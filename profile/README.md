@@ -26,7 +26,7 @@ We checked 600 of the passages Tulis flagged in [six public sets of docs](#teste
 
 ## Learn more
 
-[Tulis Academy](https://github.com/tulis-app/monorepo/blob/main/docs/README.md) has a first lesson, guides for each task and the full reference.
+[Tulis Academy](https://tulis-app.com/academy/) has a first lesson, guides for each task and the full reference.
 
 ## Tested on
 

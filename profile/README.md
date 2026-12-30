@@ -14,19 +14,19 @@ You don't write any rules: your own docs are the guide. Two teams can get opposi
 
 Technical writers, and anyone else who writes a team's docs. Tulis works in the VS Code editor and on the command line. It reads docs in English, written in Markdown or MDX and kept in a git repo.
 
-Tulis isn't released yet. To hear about the first release, watch the [tulis repo](https://github.com/tulis-app/tulis).
+Tulis isn't released yet. To hear about the first release, watch the [Tulis repo](https://github.com/tulis-app/monorepo).
 
 ## Your docs stay with you
 
-Tulis runs on your computer and sends nothing anywhere. It needs no account and uses no AI: it counts and compares. The [privacy page](https://github.com/tulis-app/tulis/blob/main/PRIVACY.md) says what it reads and saves.
+Tulis runs on your computer and sends nothing anywhere. It needs no account and uses no AI: it counts and compares. The [privacy page](https://github.com/tulis-app/monorepo/blob/main/PRIVACY.md) says what it reads and saves.
 
 ## How often it's right
 
-We checked 600 of the passages Tulis flagged in [six public sets of docs](#tested-on) by hand, and 85% of the flags were right (likely between 82% and 87%). You can [rerun the check yourself](https://github.com/tulis-app/tulis/blob/main/scripts/precision/README.md).
+We checked 600 of the passages Tulis flagged in [six public sets of docs](#tested-on) by hand, and 85% of the flags were right (likely between 82% and 88%). You can [rerun the check yourself](https://github.com/tulis-app/monorepo/blob/main/scripts/precision/README.md).
 
 ## Learn more
 
-[Tulis Academy](https://github.com/tulis-app/tulis/blob/main/docs/README.md) has a first lesson, guides for each task and the full reference.
+[Tulis Academy](https://github.com/tulis-app/monorepo/blob/main/docs/README.md) has a first lesson, guides for each task and the full reference.
 
 ## Tested on
 
@@ -43,8 +43,8 @@ We test Tulis on the public docs of six projects, each at a fixed version. Thank
 
 ## Problems and ideas
 
-Found a problem, or missing something? [Open an issue](https://github.com/tulis-app/tulis/issues). Tulis doesn't accept code or pull requests from outside.
+Found a problem, or missing something? [Open an issue](https://github.com/tulis-app/monorepo/issues). Tulis doesn't accept code or pull requests from outside.
 
 ## Licence
 
-Tulis is source available under the [Functional Source License (FSL-1.1-MIT)](https://github.com/tulis-app/tulis/blob/main/LICENSE).
+Tulis is source available under the [Functional Source License (FSL-1.1-MIT)](https://github.com/tulis-app/monorepo/blob/main/LICENSE).

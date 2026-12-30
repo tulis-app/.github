@@ -14,7 +14,7 @@ You don't write any rules: your own docs are the guide. Two teams can get opposi
 
 Technical writers, and anyone else who writes a team's docs. Tulis works in the VS Code editor and on the command line. It reads docs in English, written in Markdown or MDX and kept in a git repo.
 
-Tulis isn't released yet. To hear about the first release, watch the [Tulis repo](https://github.com/tulis-app/monorepo).
+Get Tulis for [VS Code](https://marketplace.visualstudio.com/items?itemName=tulis-app.tulis), for [other editors based on VS Code](https://open-vsx.org/extension/tulis-app/tulis), or as a [command line tool](https://www.npmjs.com/package/@tulis-app/cli).
 
 ## Your docs stay with you
 
